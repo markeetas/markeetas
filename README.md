@@ -1,4 +1,4 @@
-# Moje projekty
+# My projects
 
 ## Web Applications
 https://github.com/markeetas/itnetwork-kurz                                                                    
